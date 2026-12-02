@@ -26,7 +26,7 @@ export function IndexPage({ events }: { events: Event[] }) {
             <div class="event-grid">
               <div class="event-content">
                 <h3>{nextEvent.title}</h3>
-                <p>{nextEvent.description}</p>
+                <p>{{ html: nextEvent.description }}</p>
                 <div style={{ marginTop: "24px" }}>
                   <div class="event-meta">
                     <i class="fa fa-calendar"></i>
