@@ -1,4 +1,4 @@
-import { renderToString } from 'jsx-async-runtime';
+import { jsxToString } from 'jsx-async-runtime';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { exec } from 'child_process';
@@ -76,7 +76,7 @@ export default function (eleventyConfig) {
           }
 
           const content = component(data);
-          return await renderToString(content);
+          return await jsxToString.call({}, content);
         } catch (error) {
           console.error(`Error processing ${inputPath}:`, error);
           throw error;

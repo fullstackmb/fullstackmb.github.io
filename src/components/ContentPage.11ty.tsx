@@ -13,7 +13,7 @@ export function ContentPage({ content }) {
 
     <section class="section bg-white">
       <div class="container document">
-        {content}
+        {{ html: content }}
       </div>
     </section>
 
