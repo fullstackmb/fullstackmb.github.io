@@ -45,7 +45,7 @@
   "description": "",
   "type": "module",
   "dependencies": {
-    "@11ty/eleventy-fetch": "^4.0.1",
+    "@11ty/eleventy-fetch": "^6.0.1",
     "child_process": "^1.0.2",
     "class-variance-authority": "^0.7.0",
     "dompurify": "^3.4.17",
@@ -74,7 +74,7 @@
     "globals": "^17.13.0",
     "happy-dom": "^21.0.4",
     "prettier": "^3.9.10",
-    "rimraf": "^6.0.1",
+    "rimraf": "^6.1.4",
     "tsx": "^4.23.15",
     "typescript-eslint": "^8.72.1"
   }
